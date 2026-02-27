@@ -1,0 +1,87 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "shell",
+            "label": "C/C++: cl.exe build project",
+            "command": "${workspaceFolder}\\build.bat",
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "shell": {
+                    "executable": "cmd.exe",
+                    "args": ["/d", "/c"]
+                }
+            },
+            "problemMatcher": [
+                "$msCompile"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "detail": "Build with organized output: build/obj/ for objects, build/exe/ for executable"
+        },
+        {
+            "type": "shell",
+            "label": "Clean build artifacts",
+            "command": "cmd",
+            "args": [
+                "/c",
+                "if exist \"${workspaceFolder}\\build\" (rmdir /S /Q \"${workspaceFolder}\\build\" && echo Build directory cleaned) else (echo No build directory to clean)"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "shell": {
+                    "executable": "cmd.exe",
+                    "args": ["/d", "/c"]
+                }
+            },
+            "problemMatcher": [],
+            "detail": "Remove build directory with all compiled files"
+        },
+        {
+            "type": "shell",
+            "label": "Build and Run",
+            "command": "${workspaceFolder}\\build\\exe\\main.exe",
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "shell": {
+                    "executable": "cmd.exe",
+                    "args": ["/d", "/c"]
+                }
+            },
+            "dependsOn": ["C/C++: cl.exe build project"],
+            "problemMatcher": [],
+            "detail": "Build project and run the executable"
+        },
+        {
+            "type": "shell",
+            "label": "Build and Run to File",
+            "command": "${workspaceFolder}\\build\\exe\\main.exe > ${workspaceFolder}\\output.txt 2>&1",
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "shell": {
+                    "executable": "cmd.exe",
+                    "args": ["/d", "/c"]
+                }
+            },
+            "dependsOn": ["C/C++: cl.exe build project"],
+            "problemMatcher": [],
+            "detail": "Build project, run the executable and redirect output to output.txt"
+        },
+        {
+            "type": "shell",
+            "label": "Test Log Parser",
+            "command": "test\\build_test_log_parser.bat && test_log_parser.exe",
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "shell": {
+                    "executable": "cmd.exe",
+                    "args": ["/d", "/c"]
+                }
+            },
+            "problemMatcher": [],
+            "detail": "Compila y ejecuta test_log_parser.exe con Test_00.log"
+        }
+    ]
+}

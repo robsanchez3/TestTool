@@ -1,0 +1,70 @@
+Con la infraestructura que ya hay montada voy a diseñar un entorno de pruebas para el software contenido en la ruta: C:\Roberto\O3\OztDUI_UsbFlash\Drivers\O3.
+Este software es una FSM que envía y recibe comandos serie mediante los recursos del directorio Dependencies (Com_o3.c y Com_o3.h).
+Com_o3.c está replicado en local para simular las comunicaciones serie partiendo de los datos que encuentre almacenados en ciertos ficheros .log (Esto es lo que queremos implementar).
+Contamos con ficheros .log que contienen capturas del bus de comunicaciones de una determinada secuencia de la FSM. El objetivo es el siguiente:
+1. Recibir un comando que la FSM pretende enviar mediante la función COM_O3_PutString().
+2. Buscar la primera aparición de ese comando en el fichero .log que hayamos seleccionado.
+3. Devolver la respuesta registrada a ese comando en nuestro.log a la FSM mediante COM_O3_DataAvailable() y COM_O3_GetChar().
+
+Consideraciones:
+1. Cuando se reciba un mismo tipo de comando desde la FSM por segunda vez, se devolverá la respuesta correspondiente a la segunda aparición del comando en el fichero, y así sucesivamente con todas las sucesivas recepciones de comandos.
+2. Si el número de comandos de un mismo tipo recibidos desde la FSM supera el de comandos registrados en el fichero se devuelve la respuesta correspondiente al último del fichero.
+3. Se diferenciarán dos tipos de comandos: mandatorios y libres. De que clase es cada uno de los recibidos desde la FSM se decidirá en función de un fichero de configuración que registrará solo la lista de mandatorios ( si un comando no aparece se considera libre)
+4. Se debe considerar el orden en que se reciben los comandos mandatorios desde la FSM (este es el test que se quiere realizar sobre la FSM) comparando este orden con cómo están ordenados en el fichero .log. Si no se sigue el mismo orden Se para la ejecución y se muestra un mensaje de error al usuario.
+5. La prueba empezará cuando se reciba el primer comando mandatorio, hasta ese momento todos los comandos se responderán con la primera aparición de los mismos en el .log, sin aplicar los criterios explicados anteriormente.
+6. La prueba finalizará cuando se reciba y responda el ultimo comando mandatorio del fichero.
+
+Datos sobre el protocolo de comunicaciones capturadas en los fichero .log:
+1. Los comandos recibidos desde la FSM empiezan en el principio de una línea con el carácter { y terminan con retorno de carro
+2. las respuestas que se envían al a FSM empiezan en la siguiente línea con {@ si la respuesta es afirmativa o {# si se informa de un error y terminan con retorno de carro
+
+Organización de directorios
+1. en el directorio fakes se han incluido todos los recursos para enlazar con la FSM
+2. los recursos para implementar el tes se alojarán en el directorio test
+3. los ficheros .log se alojarán en el directorio log
+
+Otras cosideraciones:
+1. Si en la lista de comandos mandatorios aparece el caracter *, implicará que significa que ahi puede venir cualquier caracter en los comandos recibidos desde la FSM
+2. Si en la lista de comandos mandatorios aparece el caracter * como ultimo del comando indica que a partir de ahí vale cualquier comando recibido desde la FSM
+
+
+en lugar de implementar todo de golpe propón un plan para ir incluyendo recursos
+
+
+
+Aquí tienes un plan de implementación por etapas para tu entorno de pruebas, siguiendo tus requisitos y organización de directorios:
+
+1. Estructura de directorios (ya creada)
+fakes/: Recursos fake para la FSM.
+test/: Framework y utilidades de test.
+test/config/: Fichero de configuración de comandos mandatorios (mandatories.txt).
+log/: Ficheros .log con capturas del bus de comunicaciones.
+2. Etapas de desarrollo
+1. Inicialización y configuración
+
+Verificar que los directorios y archivos base existen.
+Usar mandatories.txt para definir los comandos mandatorios, soportando comodines (*).
+2. Parser de ficheros .log
+
+Implementar en test/ una utilidad en C que:
+Lea un fichero .log y almacene comandos y respuestas en memoria, manteniendo el orden y permitiendo búsquedas por comando y aparición.
+3. Interfaz fake para Com_o3.c
+
+Modificar Com_o3.c para:
+Interceptar llamadas a COM_O3_PutString(), COM_O3_DataAvailable() y COM_O3_GetChar().
+Almacenar los comandos enviados por la FSM y preparar la respuesta adecuada según el .log cargado.
+4. Gestión de mandatorios y libres
+
+Implementar la lógica para distinguir entre comandos mandatorios y libres usando el fichero de configuración.
+Añadir control de orden de comandos mandatorios y validación según el .log, usando coincidencia por patrón (comodín *).
+5. Control de flujo de la prueba
+
+Implementar el inicio y fin de la prueba según los criterios definidos (primer y último mandatorio).
+Añadir mensajes de error y control de parada si el orden de mandatorios no es correcto.
+6. Utilidades y reporting
+
+Añadir utilidades para mostrar el estado de la prueba, errores y resumen de resultados.
+Permitir selección de fichero .log y fichero de configuración desde el entorno de test.
+¿Quieres que empiece por el parser de .log y el esqueleto de la lógica de test en test/?
+
+GPT-4.1 • 0x

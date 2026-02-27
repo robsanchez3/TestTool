@@ -1,0 +1,14 @@
+4. Guardar el plan
+El archivo ya está abierto, solo presiona Ctrl+S y elige dónde guardarlo (sugiero: c:\Roberto\O3\TestTool\docs\plan-test-system.md)
+
+Recomendación práctica:
+Para tu primer plan, te sugiero implementación por fases:
+
+Primero: "Implementa los pasos 1 y 2 (estructuras y parser CSV)"
+Compilar y verificar que funciona
+Luego: "Implementa el paso 3 (ejecutor)"
+Probar con un test sencillo
+Continuar con pasos 4-7
+Esto reduce riesgo y te permite detectar problemas temprano.
+
+¿Qué prefieres hacer? ¿Implemento todo de una vez o vamos por fases?

@@ -1,0 +1,51 @@
+{
+    "configurations": [
+        {
+            "name": "Win32",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "C:\\Roberto\\O3\\OztDUI_UsbFlash\\Drivers\\O3\\",
+                "C:\\Roberto\\O3\\OztDUI_UsbFlash\\Drivers\\O3\\Fsm_o3\\",
+                "C:\\Roberto\\O3\\OztDUI_UsbFlash\\Drivers\\O3\\Timer\\",
+                "C:\\Roberto\\O3\\OztDUI_UsbFlash\\Drivers\\O3\\Syringe\\",
+                "C:\\Roberto\\O3\\OztDUI_UsbFlash\\Drivers\\O3\\Protocol\\",
+                "C:\\Roberto\\O3\\OztDUI_UsbFlash\\Drivers\\O3\\Dependencies\\"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE",
+                "strtok_r=strtok_s"
+            ],
+            "windowsSdkVersion": "10.0.26100.0",
+            "compilerPath": "cl.exe",
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "windows-msvc-x64"
+        },
+        {
+            "name": "MyCongfig",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "C:\\Roberto\\O3\\OztDUI_UsbFlash\\Drivers\\O3\\",
+                "C:\\Roberto\\O3\\OztDUI_UsbFlash\\Drivers\\O3\\Fsm_o3\\",
+                "C:\\Roberto\\O3\\OztDUI_UsbFlash\\Drivers\\O3\\Timer\\",
+                "C:\\Roberto\\O3\\OztDUI_UsbFlash\\Drivers\\O3\\Syringe\\",
+                "C:\\Roberto\\O3\\OztDUI_UsbFlash\\Drivers\\O3\\Protocol\\",
+                "C:\\Roberto\\O3\\OztDUI_UsbFlash\\Drivers\\O3\\Dependencies\\"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE",
+                "strtok_r=strtok_s"
+            ],
+            "windowsSdkVersion": "10.0.26100.0",
+            "compilerPath": "cl.exe",
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "windows-msvc-x64"
+        }
+    ],
+    "version": 4
+}

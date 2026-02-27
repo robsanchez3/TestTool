@@ -1,0 +1,15 @@
+# Lista de comandos mandatorios para la FSM
+# El carácter * es comodín
+# Ejemplo:
+{EVS,0*
+{EVS,1*
+{O3STP,7C
+{FSTP,46
+{FS,*
+{O3S,*
+{FSTR,44
+{O3STR,*
+{ERCLR,*
+{ERSKIP,*
+
+

@@ -1,0 +1,24 @@
+# Test Suite Configuration File;;;;;;;;;;;
+# Format: test_id [coma] test_name [coma] cfg_path [coma] log_path [coma] event1:tick1 [coma] event2:tick2;...;;;;;;;;;;
+# Events: ENTER (play/start) - CANCEL (stop) - GENERIC (release/pause);;;;;;;;;;;
+#;;;;;;;;;;;
+# Examples:;;;;;;;;;;;
+#   1 [coma] My Test [coma] config.cfg;test.log              <- No events;;;;;;;;;;
+#   2 [coma] Event Test [coma] config.cfg [coma] test.log [coma] ENTER:15000 [coma] CANCEL:30000  <- With events;;;;;;;;;;;
+#;;;;;;;;;;;
+#Number;Name;Therapy config file;Test log file;Event 1;Event 2;Event 3;Event 4;Event 5;Event 6;Event 7;Event 8
+1;SyringeAuto_10_20;log/config/syringe_20.cfg;log/Syringe10_20_gm0.log;;;;;;;;
+2;ManualSyringe100;log/config/manual_syringe_20.cfg;log/ManualSyringe100_20_gm0.log;ENTER:15000;GENERIC:25000;CANCEL:30000;;;;;
+3;Continuous15-30-1Clean;log/config/continuo_15_30_1.cfg;log/continuous_15_30_1_clean_gm0.log;;;;;;;;
+4;ContinuousCancelafter30;log/config/continuo_15_30_1.cfg;log/continuous_15_30_1_cancel_after_30_gm0.log;CANCEL:30000;;;;;;;
+5;ContinuousCancelafter5;log/config/continuo_15_30_1.cfg;log/continuous_15_30_1_clean_cancel_after_5_gm0.log;CANCEL:68400;;;;;;;
+6;ContinuousExtendOnce;log/config/continuo_15_30_1.cfg;log/continuous_15_30_1_clean_extend_once_after_5_gm0.log;ENTER:68400;;;;;;;
+7;RInsufflationComplex;log/config/r_insufflation_1_30_2000.cfg;log/r_insufflation_1_30_2000_play_15_pause_25_play_35_cancel_45_gm0.log;ENTER:15000;ENTER:25000;ENTER:35000;CANCEL:45000;;;;
+8;VInsufflationPauseCancel;log/config/v_insufflation_20_20_10.cfg;log/v_insufflation_20_20_10_play_20_pause_30_cancel_40_cancel_45_gm0.log;ENTER:20000;ENTER:30000;CANCEL:40000;;;;;
+9;Manual5-15ReleaseCancel;log/config/manual_5_15.cfg;log/manual_5_15_play_20_release_30_cancel_40_gm0.log;ENTER:20000;GENERIC:30000;CANCEL:35000;;;;;
+10;VacuumTime;log/config/vacuum_t_40.cfg;log/vacuum_t_40_gm0.log;;;;;;;;
+11;Vacuum Pressure;log/config/vacuum_p_700.cfg;log/vacuum_p_700_gm0.log;;;;;;;;
+12;ClosedBag;log/config/closed_bag10_10_10_1.cfg;log/closed_bag_10_10_10_1_gm0.log;;;;;;;;
+13;Open Bag;log/config/open_bag15_20_1_10.cfg;log/open_bag_15_20_1_10_gm0.log;;;;;;;;
+14;Dose_15_2001;log/config/dose_15_2001.cfg;log/dose_15_2001_gm0.log;;;;;;;;
+15;Saline;log/config/saline_100_20_30_1.cfg;log/saline_100_20_30_1_gm0.log;;;;;;;;

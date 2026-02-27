@@ -1,0 +1,33 @@
+# Este fichero corresponde con una secuencia de arranque rapido.
+# Genera un error de secuencia porque O3STP y FSTP estánen orden incorrecto.
+# El objetivo es probar que el software de prueba es operativo.
+{RST,02
+{@,RST,00,42
+{ERCLR,1D
+{@,ERCLR,00,5D
+{*,7D
+{@,*,00,3D
+{*,7D
+{@,*,00,3D
+{EVS,0,0,17
+{@,EVS,00,57
+{EVS,1,1,17
+{@,EVS,00,57
+{FSTP,46
+{@,FSTP,00,06
+{O3STP,7C
+{@,O3STP,00,3C
+{AFS,0,0,03
+{@,AFS,00,43
+{*,7D
+{@,*,00,3D
+{*,7D
+{@,*,00,3D
+{*,7D
+{@,*,00,3D
+{*,7D
+{@,*,00,3D
+{*,7D
+{@,*,00,3D
+{*,7D
+{@,*,00,3D
