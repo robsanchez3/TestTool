@@ -1,3 +1,9 @@
 nul
 **/nul
 *.obj
+*.ex
+*.exe
+*.ilk
+*.pbd
+*.pdb
+*.log
