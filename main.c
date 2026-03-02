@@ -19,7 +19,7 @@
 // ============================================================
 
 // Activar sistema de tests desde archivo CSV (1) o usar llamadas directas (0)
-#define USE_TEST_FILE 0
+#define USE_TEST_FILE 1
 
 // Configuración de ejecución cuando USE_TEST_FILE = 1
 #define EXECUTION_MODE SEQUENTIAL      // SEQUENTIAL, REVERSE, RANDOM, PERMUTATIONS, RANDOM_SUBSET
