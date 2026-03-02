@@ -104,7 +104,7 @@ static int parse_events(const char* events_str, TestEvent* events, int max_event
         
         // Si está vacío después del trim, skip
         if (strlen(token) == 0) {
-            token = strtok(NULL, ",");
+            token = strtok(NULL, delim_str);
             continue;
         }
         
