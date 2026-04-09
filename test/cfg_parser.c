@@ -3,8 +3,8 @@
 #include <stdlib.h>
 #include <ctype.h>
 #include "debug_print.h"
-#include "C:\Roberto\O3\OztDUI_UsbFlash\Drivers\O3\Fsm_o3\fsm_o3.h"
-#include "C:\Roberto\O3\OztDUI_UsbFlash\Drivers\O3\Fsm_o3\fsm_o3_operation.h"
+#include "C:\Roberto\O3\O3dev_edt_00\Drivers\O3\Fsm_o3\fsm_o3.h"
+#include "C:\Roberto\O3\O3dev_edt_00\Drivers\O3\Fsm_o3\fsm_o3_operation.h"
 
 extern FSM_O3_OPERATION_T GLB_fsm_o3;
 

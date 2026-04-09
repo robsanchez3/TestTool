@@ -3,7 +3,7 @@
 #include <string.h>
 #include "debug_print.h"
 #include "sim_com_o3.h"
-#include "C:\Roberto\O3\OztDUI_UsbFlash\Drivers\O3\Fsm_o3\fsm_o3_operation.h"
+#include "C:\Roberto\O3\O3dev_edt_00\Drivers\O3\Fsm_o3\fsm_o3_operation.h"
 
 #define MAX_SCHEDULED_EVENTS 8
 

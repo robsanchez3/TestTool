@@ -11,12 +11,12 @@ cl.exe ^
   /Dstrtok_r=strtok_s ^
   /I "." ^
   /I "fakes" ^
-  /I "C:\Roberto\O3\OztDUI_UsbFlash\Drivers\O3\" ^
-  /I "C:\Roberto\O3\OztDUI_UsbFlash\Drivers\O3\Fsm_o3\" ^
-  /I "C:\Roberto\O3\OztDUI_UsbFlash\Drivers\O3\Timer\" ^
-  /I "C:\Roberto\O3\OztDUI_UsbFlash\Drivers\O3\Syringe\" ^
-  /I "C:\Roberto\O3\OztDUI_UsbFlash\Drivers\O3\Protocol\" ^
-  /I "C:\Roberto\O3\OztDUI_UsbFlash\Drivers\O3\Dependencies\" ^
+  /I "C:\Roberto\O3\O3dev_edt_00\Drivers\O3\" ^
+  /I "C:\Roberto\O3\O3dev_edt_00\Drivers\O3\Fsm_o3\" ^
+  /I "C:\Roberto\O3\O3dev_edt_00\Drivers\O3\Timer\" ^
+  /I "C:\Roberto\O3\O3dev_edt_00\Drivers\O3\Syringe\" ^
+  /I "C:\Roberto\O3\O3dev_edt_00\Drivers\O3\Protocol\" ^
+  /I "C:\Roberto\O3\O3dev_edt_00\Drivers\O3\Dependencies\" ^
   /Fo"build\obj\\" ^
   /Fd"build\obj\\" ^
   /Fe"build\exe\main.exe" ^
@@ -34,11 +34,11 @@ cl.exe ^
   test\test_utils.c ^
   test\test_logger.c ^
   test\debug_print.c ^
-  C:\Roberto\O3\OztDUI_UsbFlash\Drivers\O3\Fsm_o3\fsm_o3.c ^
-  C:\Roberto\O3\OztDUI_UsbFlash\Drivers\O3\Fsm_o3\fsm_o3_operation.c ^
-  C:\Roberto\O3\OztDUI_UsbFlash\Drivers\O3\Timer\Timer.c ^
-  C:\Roberto\O3\OztDUI_UsbFlash\Drivers\O3\Syringe\Syringe.c ^
-  C:\Roberto\O3\OztDUI_UsbFlash\Drivers\O3\Protocol\Protocol.c
+  C:\Roberto\O3\O3dev_edt_00\Drivers\O3\Fsm_o3\fsm_o3.c ^
+  C:\Roberto\O3\O3dev_edt_00\Drivers\O3\Fsm_o3\fsm_o3_operation.c ^
+  C:\Roberto\O3\O3dev_edt_00\Drivers\O3\Timer\Timer.c ^
+  C:\Roberto\O3\O3dev_edt_00\Drivers\O3\Syringe\Syringe.c ^
+  C:\Roberto\O3\O3dev_edt_00\Drivers\O3\Protocol\Protocol.c
 
 if %ERRORLEVEL% EQU 0 (
   echo.

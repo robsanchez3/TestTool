@@ -7,7 +7,7 @@
 #include "debug_print.h"
 #include "event_sim.h"
 #include "test_registry.h"
-#include "C:\Roberto\O3\OztDUI_UsbFlash\Drivers\O3\Fsm_o3\fsm_o3_operation.h"
+#include "C:\Roberto\O3\O3dev_edt_00\Drivers\O3\Fsm_o3\fsm_o3_operation.h"
 
 #define MAX_FAILED_TESTS 10
 #define MAX_WARNINGS 50

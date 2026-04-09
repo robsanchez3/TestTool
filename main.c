@@ -11,8 +11,8 @@
 #include "test/test_registry.h"
 #include "test/test_utils.h"
 
-#include "C:\Roberto\O3\OztDUI_UsbFlash\Drivers\O3\Fsm_o3\fsm_o3.h"
-#include "C:\Roberto\O3\OztDUI_UsbFlash\Drivers\O3\Fsm_o3\fsm_o3_operation.h"
+#include "C:\Roberto\O3\O3dev_edt_00\Drivers\O3\Fsm_o3\fsm_o3.h"
+#include "C:\Roberto\O3\O3dev_edt_00\Drivers\O3\Fsm_o3\fsm_o3_operation.h"
 
 // ============================================================
 // TEST EXECUTION CONFIGURATION
